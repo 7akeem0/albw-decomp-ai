@@ -1,0 +1,2 @@
+#include "../../../work7/gpt15/range.h"
+extern "C" const u32 ro_006A7FEC[2];extern "C" u32 data_0071613C;extern "C" u32 func_00103CBC(u32);extern "C" u32 func_00104868(u32*,u32,u32,u32);struct Result{u32 v;};u32 sign(Result r){return r.v>>31;}extern "C" u32 func_0010149C(){u32 config=ro_006A7FEC[1];if(data_0071613C==0){u32 value=func_00103CBC(config);Result r={func_00104868(&data_0071613C,config,value,0)};if(sign(r))return r.v;}return 0;}

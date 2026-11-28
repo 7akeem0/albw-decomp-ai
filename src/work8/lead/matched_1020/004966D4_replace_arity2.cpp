@@ -1,0 +1,48 @@
+struct Worker {
+    virtual void slot0();
+    virtual void slot1();
+    virtual void slot2();
+    virtual void slot3();
+    virtual void slot4();
+    virtual void slot5();
+    virtual void slot6();
+    virtual void slot7();
+    virtual void slot8();
+    virtual void slot9();
+    virtual void slot10();
+    virtual void slot11();
+    virtual void slot12();
+    virtual void slot13();
+    virtual void slot14();
+    virtual void slot15();
+    virtual void slot16();
+    virtual void slot17();
+    virtual void slot18();
+    virtual void slot19();
+    virtual void slot20();
+    virtual void slot21();
+    virtual void slot22();
+    virtual void slot23();
+    virtual void slot24();
+    virtual void slot25();
+    virtual void slot26();
+    virtual void slot27();
+    char prefix[0xa0 - 4];
+    unsigned priority;
+    char pad[0xb0 - 0xa4];
+    unsigned long long start, previous;
+};
+extern void* data_00715160;
+extern unsigned func_005FF6E4(unsigned);
+__svc(0x28) unsigned long long getSystemTick();
+extern void func_0010E0E0(void*);
+extern void func_0010E15C(void*);
+void func_004966D4(Worker* self) {
+    self->priority = func_005FF6E4(0x402);
+    self->start = getSystemTick();
+    self->previous = getSystemTick();
+    func_0010E0E0(data_00715160);
+    self->slot27();
+    func_0010E15C(data_00715160);
+    for (;;) self->slot25();
+}

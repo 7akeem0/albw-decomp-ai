@@ -1,0 +1,223 @@
+typedef unsigned int u32;
+typedef unsigned short u16;
+typedef unsigned char u8;
+typedef long long s64;
+typedef float f32;
+
+struct SafeString_vt006F5980_dt00688D9C {
+    const char* text;
+    SafeString_vt006F5980_dt00688D9C(const char* s) : text(s) {}
+    virtual ~SafeString_vt006F5980_dt00688D9C() {}
+    virtual void assureTermination() const;
+};
+typedef SafeString_vt006F5980_dt00688D9C SafeString;
+
+struct InvalidId { s64 value; InvalidId() : value(-1) {} };
+
+struct ZeroValue { s64 value; ZeroValue() : value(0) {} };
+
+struct Actor;
+struct SpawnArgs;
+typedef Actor* (*CreateActor)(SpawnArgs*);
+
+
+struct NameRecord_dt004377E0 { u32 metadata_0[2]; SafeString text_8; ~NameRecord_dt004377E0(); };
+
+struct Statics {
+    static s64 invalid_00711198;
+    static ZeroValue zero_007111A0;
+    static NameRecord_dt004377E0 names_007111A8[178];
+    static SafeString names_0079654C[4];
+};
+
+s64 Statics::invalid_00711198 = InvalidId().value;
+
+ZeroValue Statics::zero_007111A0;
+
+SafeString Statics::names_0079654C[4] = {
+    "N_ArrowT_00",
+    "N_ArrowB_00",
+    "N_ArrowL_00",
+    "N_ArrowR_00"
+};
+
+NameRecord_dt004377E0 Statics::names_007111A8[178] = {
+    { {0x0, 0x328a5}, "State_Wait" },
+    { {0xa0000, 0x3a8bd}, "State_Move" },
+    { {0x110000, 0xb9}, "State_Jump" },
+    { {0x110000, 0xb9}, "State_KokkoJump" },
+    { {0x100000, 0x1b8}, "State_HammerJump" },
+    { {0x270000, 0x1b9}, "State_HammerJumpBig" },
+    { {0x280000, 0x1b9}, "State_HammerJumpBigLanding" },
+    { {0x120000, 0x28ad}, "State_Landing" },
+    { {0xa0000, 0x28ad}, "State_Flutter" },
+    { {0x6b0000, 0x228bd}, "State_DashStagger" },
+    { {0xf0000, 0x228bd}, "State_IceStagger" },
+    { {0x3a0001, 0x20115}, "State_DamageNormalF" },
+    { {0x3b0001, 0x20115}, "State_DamageNormalB" },
+    { {0x3c0001, 0x20115}, "State_DamageMiddleF" },
+    { {0x3d0001, 0x20115}, "State_DamageMiddleB" },
+    { {0x3e0001, 0x20115}, "State_DamageBigF" },
+    { {0x3f0001, 0x20115}, "State_DamageBigB" },
+    { {0x420001, 0x20114}, "State_DamageFall" },
+    { {0x4c0001, 0x20314}, "State_DamageDrown" },
+    { {0x4d0001, 0x20314}, "State_DamageSandDrown" },
+    { {0x4e0001, 0x20314}, "State_DamageLavaFall" },
+    { {0x430001, 0x20114}, "State_DamageBiriBiri" },
+    { {0x440001, 0x20014}, "State_DamagePiyori" },
+    { {0x450001, 0x20014}, "State_DamageBoyoyon" },
+    { {0x450001, 0x20314}, "State_DamageFirePillar" },
+    { {0x1, 0x20114}, "State_DamageHammer" },
+    { {0x1, 0x20114}, "State_DamageTornade" },
+    { {0x440001, 0x20114}, "State_DamageTornadeWait" },
+    { {0xfffe0001, 0x20114}, "State_DamageBoomerangPull" },
+    { {0x460001, 0x20114}, "State_DamageSwimF" },
+    { {0x470001, 0x20114}, "State_DamageSwimB" },
+    { {0x3c0001, 0x20115}, "State_DamageFireF" },
+    { {0x3d0001, 0x20115}, "State_DamageFireB" },
+    { {0xfffe0001, 0x20014}, "State_DamageIce" },
+    { {0x480001, 0x315}, "State_DamageGrab" },
+    { {0x490001, 0x315}, "State_DamageGrabLikeLike" },
+    { {0x450001, 0x315}, "State_DamageBelchLikeLike" },
+    { {0x400001, 0x315}, "State_DamageBelchLikeLikeUp" },
+    { {0x4b0001, 0x315}, "State_DamageChewUpLikeLike" },
+    { {0x150001, 0x20015}, "State_DamageShield" },
+    { {0xfffe0001, 0x20315}, "State_DamageSceneChange" },
+    { {0x1, 0x20b15}, "State_DamageLayerChange" },
+    { {0x160002, 0x73495}, "State_CutRF" },
+    { {0x180002, 0x37495}, "State_SwordBrace" },
+    { {0x1a0002, 0x3f495}, "State_SwordWalk" },
+    { {0x1c0002, 0x37495}, "State_SwordCompete" },
+    { {0x1e0002, 0x73495}, "State_SwordRolling" },
+    { {0x200002, 0x73595}, "State_SwordSpecialRolling" },
+    { {0x890002, 0x11594}, "State_SwordDrinkPurple" },
+    { {0x130003, 0x2f095}, "State_ShieldUp" },
+    { {0x140003, 0x2f095}, "State_ShieldWait" },
+    { {0x340004, 0x2f495}, "State_FireShotWait" },
+    { {0x350004, 0x414d4}, "State_FireShot" },
+    { {0x220005, 0x2f495}, "State_BowWait" },
+    { {0x230005, 0x41494}, "State_BowShot" },
+    { {0x240006, 0x2f495}, "State_HammerWait" },
+    { {0x250006, 0x41494}, "State_HammerAttack" },
+    { {0x260006, 0x41494}, "State_HammerMiss" },
+    { {0x290007, 0x2f495}, "State_TornadeWait" },
+    { {0x2a0007, 0x1494}, "State_TornadeAttack" },
+    { {0xfffe0007, 0x1494}, "State_TornadeFloat" },
+    { {0x2b0007, 0x1295}, "State_TornadeWinded" },
+    { {0x120007, 0x28ac}, "State_TornadeLanding" },
+    { {0x630008, 0x2aa95}, "State_SwimWait" },
+    { {0x620008, 0x20a95}, "State_SwimAccel" },
+    { {0x650008, 0x20294}, "State_SwimLand" },
+    { {0x640008, 0x22395}, "State_SwimDive" },
+    { {0x660008, 0x1295}, "State_SwimFlowing" },
+    { {0x670009, 0x228bd}, "State_DashWait" },
+    { {0x680009, 0x2a8bd}, "State_DashShot" },
+    { {0x690009, 0x115}, "State_DashBreak" },
+    { {0x400009, 0x114}, "State_DashBreakUp" },
+    { {0x2f0009, 0x5294}, "State_DashAttachWall" },
+    { {0x6a0009, 0x228bd}, "State_DashBrake" },
+    { {0x32000a, 0x2f495}, "State_BoomerangWait" },
+    { {0x33000a, 0x41494}, "State_BoomerangShot" },
+    { {0x2c000b, 0x2f495}, "State_HookShotWait" },
+    { {0x2d000b, 0x41494}, "State_HookShotShot" },
+    { {0x2e000b, 0x1594}, "State_HookShotHooked" },
+    { {0x5e000b, 0x4a90}, "State_HookShotGraspPull" },
+    { {0x61000b, 0x4210}, "State_HookShotWaitPull" },
+    { {0x2f000b, 0x5294}, "State_HookShotAttachWall" },
+    { {0x30000b, 0x4210}, "State_HookShotWaterSwitchPull" },
+    { {0x36000c, 0x2f495}, "State_SandRodWait" },
+    { {0x37000c, 0x41494}, "State_SandRodShot" },
+    { {0x37000c, 0x1494}, "State_SandRodDestroy" },
+    { {0x38000d, 0x2f495}, "State_IceRodWait" },
+    { {0x39000d, 0x41494}, "State_IceRodShot" },
+    { {0xa000e, 0x15a}, "State_StageIn" },
+    { {0x12000e, 0x15a}, "State_StageInFalling" },
+    { {0x63000e, 0x35a}, "State_StageInSwim" },
+    { {0x27000e, 0x158}, "State_StageInTornadeJump" },
+    { {0xa000e, 0x15a}, "State_StageOut" },
+    { {0x12000e, 0x15a}, "State_StageOutFalling" },
+    { {0xfffe000e, 0x158}, "State_StageOutTornade" },
+    { {0xa000e, 0x15a}, "State_ZeldaScroll" },
+    { {0xfffe000e, 0x158}, "State_LayerScroll" },
+    { {0xe, 0x15a}, "State_UraOmoteIn" },
+    { {0xa000e, 0x15b}, "State_UraOmoteOut" },
+    { {0xa000e, 0x15b}, "State_StairUpOut" },
+    { {0xa000e, 0x15b}, "State_StairDownOut" },
+    { {0xa000e, 0x15a}, "State_StairUpIn" },
+    { {0xa000e, 0x15a}, "State_StairDownIn" },
+    { {0x82000f, 0x1350}, "State_PreWallIn" },
+    { {0x83000f, 0x1351}, "State_PreWallOut" },
+    { {0x86000f, 0x1351}, "State_PreWallOutForce" },
+    { {0x86000f, 0x1354}, "State_PreWallOutForceDamege" },
+    { {0x560010, 0x1294}, "State_Grab" },
+    { {0x570010, 0x1294}, "State_ReverseGrab" },
+    { {0x580010, 0x294}, "State_Lift" },
+    { {0x5a0010, 0x294}, "State_Throw" },
+    { {0x5b0010, 0x1294}, "State_CantGrab" },
+    { {0x5c0010, 0x4a90}, "State_GrabHeavyWait" },
+    { {0x5d0010, 0x294}, "State_GrabHeavyUp" },
+    { {0x5d0010, 0x394}, "State_LiftAndThrow" },
+    { {0x5e0011, 0x4a90}, "State_Grasp" },
+    { {0x600011, 0x4210}, "State_Push" },
+    { {0x610011, 0x4210}, "State_Pull" },
+    { {0x5e0011, 0x4a90}, "State_GraspPull" },
+    { {0x610011, 0x4210}, "State_WaitPull" },
+    { {0x6c0012, 0x310}, "State_OpenDoorSuccess" },
+    { {0x6d0012, 0x310}, "State_OpenDoorFailure" },
+    { {0xa0012, 0x113}, "State_DoorMove" },
+    { {0x6e0013, 0x358}, "State_GetDemoBefore" },
+    { {0x6f0013, 0x350}, "State_GetDemoAnm" },
+    { {0xfffe0013, 0x351}, "State_GetDemoMessage" },
+    { {0xfffe0014, 0x91}, "State_OneAnm" },
+    { {0x70014, 0x90}, "State_RailWalk" },
+    { {0x14, 0x4390}, "State_Pullup" },
+    { {0x8c0014, 0x4390}, "State_TakeAlong" },
+    { {0x8d0014, 0x4390}, "State_TakeAlongBandolero" },
+    { {0xfffe0014, 0x4193}, "State_WarpHoleOut" },
+    { {0x8b0014, 0x4191}, "State_WarpHoleIn" },
+    { {0xfffe0014, 0x4191}, "State_WarpFloorOut" },
+    { {0xfffe0014, 0x4191}, "State_WarpFloorIn" },
+    { {0xfffe0014, 0x4193}, "State_WarpSagesOut" },
+    { {0x8b0014, 0x4191}, "State_WarpSagesIn" },
+    { {0x7b0014, 0x4393}, "State_BroomRide" },
+    { {0x7c0014, 0x4391}, "State_BroomWait" },
+    { {0x7d0014, 0x4391}, "State_BroomTransferOut" },
+    { {0x7d0014, 0x4391}, "State_BroomTransferIn" },
+    { {0x7e0014, 0x4391}, "State_BroomLandA" },
+    { {0x890014, 0x90}, "State_CrossResult" },
+    { {0x70014, 0x4191}, "State_DemoWalkToTarget" },
+    { {0x14, 0x4391}, "State_DemoNoMainGame" },
+    { {0x15, 0x2158}, "State_Talk" },
+    { {0x15, 0x2150}, "State_Read" },
+    { {0x15, 0x2150}, "State_Look" },
+    { {0x15, 0x2150}, "State_Check" },
+    { {0x6d0015, 0x2351}, "State_Touch" },
+    { {0xfffe0015, 0x2092}, "State_AnmFromFlow" },
+    { {0xfffe0015, 0x93}, "State_FlowRailMove" },
+    { {0xfffe0016, 0x350}, "State_DieBefore" },
+    { {0x520016, 0x351}, "State_DieAnm" },
+    { {0x540016, 0x351}, "State_Resurge" },
+    { {0x550016, 0x351}, "State_DieRental" },
+    { {0x750017, 0x41494}, "State_Ignite" },
+    { {0x760017, 0x43494}, "State_Insectnet" },
+    { {0x770017, 0x41594}, "State_BottleDrink" },
+    { {0x780017, 0x41594}, "State_BottleBeeRelease" },
+    { {0x780017, 0x41594}, "State_BottleRelease" },
+    { {0x790017, 0x1590}, "State_RingBell" },
+    { {0x7a0017, 0x1590}, "State_MissBell" },
+    { {0x8a0017, 0x1390}, "State_BellWait" },
+    { {0x7f0017, 0x1595}, "State_BombSet" },
+    { {0x800017, 0x41494}, "State_WearHintGlasses" },
+    { {0x810017, 0x41591}, "State_UseFruitDoron" },
+    { {0x810017, 0x41591}, "State_UseFruitDahlian" },
+    { {0x17, 0x41595}, "State_EatApple" },
+    { {0x8a0017, 0x41391}, "State_WaitBottleMessage" },
+    { {0x8e0017, 0x2251}, "State_CheckKinsta" },
+    { {0xfffe0017, 0x2291}, "State_BowLightWait" },
+    { {0xfffe0017, 0x2291}, "State_BowLightShot" },
+    { {0x990018, 0x3f4d5}, "State_RSStart" },
+    { {0x990018, 0x3f4d5}, "State_RSWait" },
+    { {0x970018, 0x114d4}, "State_RSSwing" },
+    { {0x980018, 0x114d4}, "State_RSSwingInv" },
+    { {0x9a0018, 0x3f4d5}, "State_RSFollow" }
+};
