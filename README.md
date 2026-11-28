@@ -122,6 +122,25 @@ of these helpers would unlock many functions at once. This is how other large de
   `docs/LESSONS.md`. Their matches were re-checked with the same gate as ours (byte match, hack scan, relocation
   identity) before being listed here.
 
+## Acknowledgements
+
+These public projects helped this work. No code or data from them is copied into this repository; we used them as
+references and learned from them.
+
+- **[rickfay/albw-decomp](https://github.com/rickfay/albw-decomp)** (GPL-3.0): a community Ghidra export of
+  *A Link Between Worlds* with about 3,000 function and class names. We used it as a name catalog to identify
+  functions and classes (for example the actor factories and static initializers).
+- **[ShiromiyaG/Solstice](https://github.com/ShiromiyaG/Solstice)** (CC0), the matching decompilation of
+  Pokémon Ultra Sun / Ultra Moon: it showed us that the linker orders the per-function sections by their mangled
+  names, which we used to place template instances and class boundaries.
+- **[open-ead/sead](https://github.com/open-ead/sead)**: a reference for sead class layouts and inline-helper
+  spellings (the 3DS-era code differs in places; the compiler output is the judge).
+- **[zeldaret/oot3d](https://github.com/zeldaret/oot3d)** and **[3dsdecomp/asm-differ](https://github.com/3dsdecomp/asm-differ)**:
+  references for 3DS armcc builds and assembly diffing.
+- **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)** (Apache-2.0): disassembly and analysis.
+- ARM's public compiler manuals (ARM Compiler toolchain 4.1, DUI0472C and DUI0491C) and the public Norcroft C
+  compiler source (Apache-2.0), used to study the compiler's behaviour.
+
 ## Legal
 
 This project contains no Nintendo binaries, data files or assets, and no compiler files.
@@ -140,5 +159,6 @@ assets belong to Nintendo and are not included. You must supply your own legally
 - **وش باقي:** 7,288 دالة ما طابقت أبداً (28.0%). والمجموع الباقي عشان يصير التفكيك كله نظيف 7,658 دالة (29.4%).
 - **وش الجديد من 10-28:** اكتشفنا إن بعض الدوال مترجمة بـ ‎-O2‎ أو بـ ‎/fpic‎ بدل الإعدادات الافتراضية، وفيه جولات تصحيح معنى وتصحيح إملاء للمصادر.
 - **وش ما يشمل:** ما فيه أي ملفات من اللعبة (ملف الكود أو ملفات البيانات) ولا المترجم. كل واحد يجيب نسخته بنفسه.
+- **شكر:** استفدنا من مشاريع عامة: أسماء الدوال من rickfay/albw-decomp، ومعرفة ترتيب الأقسام من مشروع بوكيمون Solstice، ومراجع من open-ead/sead وzeldaret/oot3d وGhidra (التفاصيل في قسم Acknowledgements).
 - **الرخصة:** كود المشروع وتوثيقه تحت رخصة MIT (شوف ملف LICENSE). اللعبة وكودها وملفاتها ملك نينتندو وما هي موجودة هنا.
 - **ليش منشور:** الشغل منشور عشان أي أحد يبي يكمّل.
