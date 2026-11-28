@@ -11,17 +11,17 @@ not included either.
 
 | | Functions | Share of 26,008 |
 |---|---:|---:|
-| Matched, source included | 18,532 | 71.3% |
-| of which honest (no hack, see below) | 18,350 | 70.6% |
+| Matched, source included | 18,849 | 72.5% |
+| of which honest (no hack, see below) | 18,667 | 71.8% |
 | of which matched only with a hack | 182 | 0.7% |
-| Matched earlier, source not included | 188 | 0.7% |
-| Not matched yet | 7,288 | 28.0% |
+| Matched earlier, source not included | 177 | 0.7% |
+| Not matched yet | 6,982 | 26.8% |
 
-Still to do for a fully honest decomp: **7,658** functions (29.4%) = 7,288 never matched + 182 hack matches that
-need an honest source + 188 without a published source.
+Still to do for a fully honest decomp: **7,341** functions (28.2%) = 6,982 never matched + 182 hack matches that
+need an honest source + 177 without a published source.
 
-The 188 functions without source break down as follows:
-- **180:** sources lost over time, or sources that no longer compile (4) and are therefore not published.
+The 177 functions without source break down as follows:
+- **169:** sources lost over time, or sources that no longer compile, and are therefore not published.
 - **8:** prebuilt middleware/SDK library code, built with other compiler builds. This is not game code and is
   deliberately excluded.
 
@@ -29,6 +29,10 @@ The 188 functions without source break down as follows:
 Much of this came from build-flag discovery: some functions turned out to be compiled at `-O2`, or with
 `--apcs=/fpic`, instead of the defaults. Semantic-fix and spelling passes also rewrote many existing sources into
 plainer C/C++; every changed entry was re-checked byte-exact.
+
+**New since the last refresh (2026-11-28):** about 330 more matches came from two forks of this repository
+(Zamanax and mmaupas). We re-checked every one with our own tools before listing it (byte match, hack scan,
+relocation and call-arity gates); the ones that failed any gate were left out.
 
 **Correction to the first publication.** 419 entries of the first publication (2026-10-15) were removed after a
 relocation audit. `tools/fn.py` masks relocated words (call targets, global addresses), so it printed `RESULT: MATCH`
@@ -76,7 +80,7 @@ Default flags:
 ```
 --cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections
 ```
-719 functions also need `--apcs=/fpic`, and a few use `--fpu` variants. `functions.json` has the exact `cc` and `flags`
+727 functions also need `--apcs=/fpic`, and a few use `--fpu` variants. `functions.json` has the exact `cc` and `flags`
 of each function.
 
 ## Usage
@@ -103,7 +107,7 @@ See `docs/LESSONS.md` for what worked, what did not, and the measured numbers.
 
 ## Where to go next
 
-The remaining 7,288 unmatched functions are the hard tail. Our tests show the main blocker is **the shape of small inline
+The remaining 6,982 unmatched functions are the hard tail. Our tests show the main blocker is **the shape of small inline
 helpers and classes from the game's own headers**:
 - inlined constructors;
 - setters with parameters;
@@ -124,8 +128,8 @@ of these helpers would unlock many functions at once. This is how other large de
 
 ## Acknowledgements
 
-These public projects helped this work. No code or data from them is copied into this repository; we used them as
-references and learned from them.
+These public projects helped this work. Except for the matched sources from the two forks listed below, no code or
+data from them is copied into this repository; we used them as references and learned from them.
 
 - **[rickfay/albw-decomp](https://github.com/rickfay/albw-decomp)** (GPL-3.0): a community Ghidra export of
   *A Link Between Worlds* with about 3,000 function and class names. We used it as a name catalog to identify
@@ -137,6 +141,9 @@ references and learned from them.
   spellings (the 3DS-era code differs in places; the compiler output is the judge).
 - **[zeldaret/oot3d](https://github.com/zeldaret/oot3d)** and **[3dsdecomp/asm-differ](https://github.com/3dsdecomp/asm-differ)**:
   references for 3DS armcc builds and assembly diffing.
+- **[Zamanax](https://github.com/Zamanax/albw-decomp-ai)** and **[mmaupas](https://github.com/mmaupas/albw-decomp-ai)**:
+  forks of this repository that matched more functions. We checked their matches with our own tools (byte match,
+  hack scan, relocation and call-arity gates) and added the ones that passed. Thank you both.
 - **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)** (Apache-2.0): disassembly and analysis.
 - ARM's public compiler manuals (ARM Compiler toolchain 4.1, DUI0472C and DUI0491C) and the public Norcroft C
   compiler source (Apache-2.0), used to study the compiler's behaviour.
@@ -155,8 +162,9 @@ assets belong to Nintendo and are not included. You must supply your own legally
 
 ### ملخص بالعربي
 - **وش هذا المشروع:** تفكيك مطابق للعبة Zelda: A Link Between Worlds على 3DS. كل ملف هنا لما يترجَم بمترجم armcc 4.1 يعطي نفس بايتات الدالة في اللعبة بالضبط.
-- **وين وصلنا:** 71.3% من دوال اللعبة مطابقة (18,532 دالة). النظيف منها بدون حيل 18,350 دالة، يعني 70.6% من كل الدوال.
-- **وش باقي:** 7,288 دالة ما طابقت أبداً (28.0%). والمجموع الباقي عشان يصير التفكيك كله نظيف 7,658 دالة (29.4%).
+- **وين وصلنا:** 72.5% من دوال اللعبة مطابقة (18,849 دالة). النظيف منها بدون حيل 18,667 دالة، يعني 71.8% من كل الدوال.
+- **وش باقي:** 6,982 دالة ما طابقت أبداً (26.8%). والمجموع الباقي عشان يصير التفكيك كله نظيف 7,341 دالة (28.2%).
+- **وش الجديد اليوم (11-28):** حوالي 330 دالة مطابقة جت من نسختين (fork) من المشروع، من Zamanax وmmaupas، وأعدنا فحصها كلها بأدواتنا قبل ما نضيفها.
 - **وش الجديد من 10-28:** اكتشفنا إن بعض الدوال مترجمة بـ ‎-O2‎ أو بـ ‎/fpic‎ بدل الإعدادات الافتراضية، وفيه جولات تصحيح معنى وتصحيح إملاء للمصادر.
 - **وش ما يشمل:** ما فيه أي ملفات من اللعبة (ملف الكود أو ملفات البيانات) ولا المترجم. كل واحد يجيب نسخته بنفسه.
 - **شكر:** استفدنا من مشاريع عامة: أسماء الدوال من rickfay/albw-decomp، ومعرفة ترتيب الأقسام من مشروع بوكيمون Solstice، ومراجع من open-ead/sead وzeldaret/oot3d وGhidra (التفاصيل في قسم Acknowledgements).

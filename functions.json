@@ -92,6 +92,13 @@
 "path": "src/work7/ds7/hid/branchsel.cpp",
 "status": "honest"
 },
+"00100EC4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00100EC4.c",
+"status": "honest"
+},
 "00101300": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -584,6 +591,13 @@
 "path": "src/work7/ds1/func_00103C10.cpp",
 "status": "honest"
 },
+"00103CBC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00103CBC.c",
+"status": "honest"
+},
 "00103D1C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -797,6 +811,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/templater/gen/func_001052E8.cpp",
+"status": "honest"
+},
+"001052FC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001052FC.c",
 "status": "honest"
 },
 "00105374": {
@@ -1454,6 +1475,13 @@
 "path": "src/work7/gpt23/func_0010A794.cpp",
 "status": "honest"
 },
+"0010A98C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0010A98C.c",
+"status": "honest"
+},
 "0010AA40": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -2081,6 +2109,13 @@
 "path": "src/work7/gpt15/func_0010DA24.cpp",
 "status": "honest"
 },
+"0010DA3C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0010DA3C.c",
+"status": "honest"
+},
 "0010DB24": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -2291,6 +2326,20 @@
 "path": "src/work7/gpt15/variants/001100CC/v1.cpp",
 "status": "honest"
 },
+"001101DC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001101DC.cpp",
+"status": "honest"
+},
+"00110244": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00110244.cpp",
+"status": "honest"
+},
 "001102AC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -2459,6 +2508,13 @@
 "path": "src/work5/templater/gen/func_00112388.cpp",
 "status": "honest"
 },
+"00112D2C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00112D2C.c",
+"status": "honest"
+},
 "00112D6C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -2527,6 +2583,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt15/variants/001139FC/v0.cpp",
+"status": "honest"
+},
+"001145C0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001145C0.c",
 "status": "honest"
 },
 "00114600": {
@@ -10859,6 +10922,13 @@
 "path": "src/work7/gpt15/variants/0011E87C/v0.cpp",
 "status": "honest"
 },
+"0011E898": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0011E898.c",
+"status": "honest"
+},
 "0011E974": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -11167,6 +11237,13 @@
 "path": "src/work7/gpt15/variants/0012159C/v0.cpp",
 "status": "honest"
 },
+"001215C0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001215C0.cpp",
+"status": "honest"
+},
 "00121DD0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -11265,6 +11342,13 @@
 "path": "src/work5/templater/gen/func_00122EE4.cpp",
 "status": "honest"
 },
+"00122EF8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00122EF8.cpp",
+"status": "honest"
+},
 "00122FC8": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -11340,6 +11424,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt15/func_00124108.cpp",
+"status": "honest"
+},
+"0012411C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0012411C.cpp",
 "status": "honest"
 },
 "00124194": {
@@ -11854,6 +11945,13 @@
 "path": "src/work5/templater/gen/func_0012B86C.cpp",
 "status": "honest"
 },
+"0012B87C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0012B87C.cpp",
+"status": "honest"
+},
 "0012B8FC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -12160,6 +12258,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/templater/gen/func_0012EA38.cpp",
+"status": "honest"
+},
+"0012EC04": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0012EC04.c",
 "status": "honest"
 },
 "0012ED04": {
@@ -13129,6 +13234,13 @@
 "path": "src/work8/lead/matched_1020/00140DE4_replace_retype.cpp",
 "status": "honest"
 },
+"00140E68": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00140E68.cpp",
+"status": "honest"
+},
 "00141A38": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -13242,6 +13354,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/00143BAC.cpp",
+"status": "honest"
+},
+"00143C00": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00143C00.cpp",
 "status": "honest"
 },
 "00143CD4": {
@@ -13687,6 +13806,13 @@
 "path": "src/work7/gpt23/func_0014AD6C.cpp",
 "status": "honest"
 },
+"0014ADB4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0014ADB4.c",
+"status": "honest"
+},
 "0014AE1C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -13713,6 +13839,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt15/variants/0014AFE8/v0.cpp",
+"status": "honest"
+},
+"0014B00C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0014B00C.cpp",
 "status": "honest"
 },
 "0014B08C": {
@@ -14030,6 +14163,13 @@
 "path": "src/work7/gpt15/variants/0014E640/v0.cpp",
 "status": "honest"
 },
+"0014E670": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0014E670.cpp",
+"status": "honest"
+},
 "0014E818": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -14156,6 +14296,13 @@
 "path": "src/work8/lead/matched_1020/0014F85C.cpp",
 "status": "honest"
 },
+"0014FA44": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0014FA44.cpp",
+"status": "honest"
+},
 "0014FAE0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -14198,6 +14345,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt23/func_0014FD48.cpp",
+"status": "honest"
+},
+"0014FEBC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0014FEBC.cpp",
 "status": "honest"
 },
 "0014FF58": {
@@ -14547,6 +14701,20 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/00153408_replace_weak2tmpl_1127.cpp",
+"status": "honest"
+},
+"001534C0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001534C0.cpp",
+"status": "honest"
+},
+"00153528": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00153528.cpp",
 "status": "honest"
 },
 "0015358C": {
@@ -15047,6 +15215,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/hid_empty.cpp",
+"status": "honest"
+},
+"00159CD8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00159CD8.cpp",
 "status": "honest"
 },
 "00159D54": {
@@ -15700,6 +15875,13 @@
 "path": "src/work8/lead/matched_1020/0016318C_replace_weak2tmpl_1127.cpp",
 "status": "honest"
 },
+"00163210": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00163210.c",
+"status": "honest"
+},
 "00163304": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu",
@@ -16066,11 +16248,25 @@
 "path": "src/work7/gpt16/func_00166150.cpp",
 "status": "honest"
 },
+"00166188": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00166188.cpp",
+"status": "honest"
+},
 "001661DC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/opus_tp2/func_001661DC.cpp",
+"status": "honest"
+},
+"001663BC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001663BC.cpp",
 "status": "honest"
 },
 "00166460": {
@@ -16106,6 +16302,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt16/func_00166C00.cpp",
+"status": "honest"
+},
+"001672F8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001672F8.cpp",
 "status": "honest"
 },
 "0016739C": {
@@ -16199,6 +16402,13 @@
 "path": "src/work8/auto/var/v_00169688_from_00169608.cpp",
 "status": "honest"
 },
+"001699A0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001699A0.cpp",
+"status": "honest"
+},
 "00169A28": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections -I src/work8/match_pilot",
@@ -16248,6 +16458,13 @@
 "path": "src/work7/gpt16/func_0016B0E4.cpp",
 "status": "honest"
 },
+"0016B1B8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0016B1B8.cpp",
+"status": "honest"
+},
 "0016B438": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -16276,11 +16493,25 @@
 "path": "src/work8/game_re2/float/barrier/pass/new/0016B880.cpp",
 "status": "honest"
 },
+"0016C004": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0016C004.c",
+"status": "honest"
+},
 "0016C3C8": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/0016C3C8_replace_pragma1126.c",
+"status": "honest"
+},
+"0016C42C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0016C42C.cpp",
 "status": "honest"
 },
 "0016C524": {
@@ -17557,11 +17788,25 @@
 "path": "src/work5/templater/gen/func_00181EDC.cpp",
 "status": "honest"
 },
+"00182D24": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00182D24.c",
+"status": "honest"
+},
 "00182D90": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/opus_tp2/func_00182D90.cpp",
+"status": "honest"
+},
+"00182E1C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00182E1C.cpp",
 "status": "honest"
 },
 "00183340": {
@@ -18267,6 +18512,13 @@
 "path": "src/work8/lead/matched_1020/00189580_replace_prov1.cpp",
 "status": "honest"
 },
+"00189C40": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00189C40.c",
+"status": "honest"
+},
 "00189D3C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -18754,6 +19006,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt16/func_001BCC28.cpp",
+"status": "honest"
+},
+"0019579C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0019579C.cpp",
 "status": "honest"
 },
 "00195868": {
@@ -19604,7 +19863,11 @@
 "status": "honest"
 },
 "0019FD08": {
-"status": "no_source"
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork --apcs=/fpic -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0019FD08.cpp",
+"status": "honest"
 },
 "0019FDC0": {
 "cc": "4.1/b1049",
@@ -19744,6 +20007,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt16/func_001A3344.cpp",
+"status": "honest"
+},
+"001A3374": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001A3374.c",
 "status": "honest"
 },
 "001A3458": {
@@ -19942,6 +20212,13 @@
 "path": "src/work8/lead/matched_1020/001A4A88.cpp",
 "status": "honest"
 },
+"001A4AE4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001A4AE4.c",
+"status": "honest"
+},
 "001A4B68": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --apcs=/fpic",
@@ -20117,6 +20394,13 @@
 "path": "src/work7/gpt16/func_001A72A4.cpp",
 "status": "honest"
 },
+"001A7490": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001A7490.cpp",
+"status": "honest"
+},
 "001A7574": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu --inlinemax=20",
@@ -20223,6 +20507,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --apcs=/fpic",
 "hack_reasons": [],
 "path": "src/work8/nm1/l1a91_1_nw.cpp",
+"status": "honest"
+},
+"001A91A8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001A91A8.cpp",
 "status": "honest"
 },
 "001A92CC": {
@@ -20365,6 +20656,13 @@
 "path": "src/work5/templater/gen/func_001AA800.cpp",
 "status": "honest"
 },
+"001AA810": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001AA810.c",
+"status": "honest"
+},
 "001AA9C4": {
 "status": "no_source"
 },
@@ -20380,6 +20678,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt16/func_001AAC14.cpp",
+"status": "honest"
+},
+"001AAC40": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001AAC40.c",
 "status": "honest"
 },
 "001AACB4": {
@@ -20634,6 +20939,13 @@
 "path": "src/work7/gpt16/func_001AE934.cpp",
 "status": "honest"
 },
+"001AE958": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001AE958.c",
+"status": "honest"
+},
 "001AFA68": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -20723,6 +21035,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/rules/synth/t8_eval/clone_search/primary/001B0B98/rtti/candidate_dh.c",
+"status": "honest"
+},
+"001B0C48": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001B0C48.c",
 "status": "honest"
 },
 "001B0D2C": {
@@ -20949,6 +21268,13 @@
 "path": "src/work7/ds2/f_001B4EF4.cpp",
 "status": "honest"
 },
+"001B5200": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001B5200.cpp",
+"status": "honest"
+},
 "001B523C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -21169,6 +21495,13 @@
 "path": "src/work8/lead/matched_1020/001B6E04_replace_tools4a_1127.cpp",
 "status": "honest"
 },
+"001B6E54": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001B6E54.c",
+"status": "honest"
+},
 "001B6F0C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -21367,6 +21700,13 @@
 "path": "src/work7/gpt16/func_001BC434.cpp",
 "status": "honest"
 },
+"001BC72C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001BC72C.cpp",
+"status": "honest"
+},
 "001BC86C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -21505,6 +21845,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/game_re2/families/src/s16/001BE3C8_from_0016EC48_s16ec48.cpp",
+"status": "honest"
+},
+"001BE440": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001BE440.c",
 "status": "honest"
 },
 "001BED08": {
@@ -22488,6 +22835,13 @@
 "path": "src/work8/lead/matched_1020/001CB5C0_replace_pragma1126.c",
 "status": "honest"
 },
+"001CB680": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001CB680.cpp",
+"status": "honest"
+},
 "001CB784": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -22500,6 +22854,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds2/f_001CB798.cpp",
+"status": "honest"
+},
+"001CB7F8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001CB7F8.c",
 "status": "honest"
 },
 "001CB854": {
@@ -25095,6 +25456,13 @@
 "path": "src/work4/agent2/b5/func_001E5B88.cpp",
 "status": "honest"
 },
+"001E5B90": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001E5B90.cpp",
+"status": "honest"
+},
 "001E5EAC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -25685,6 +26053,13 @@
 "path": "src/work8/lead/matched_1020/001E8E48_replace_prov1.cpp",
 "status": "honest"
 },
+"001E9020": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/001E9020.cpp",
+"status": "honest"
+},
 "001E906C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -25966,6 +26341,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/002015EC.cpp",
+"status": "honest"
+},
+"00201D4C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00201D4C.cpp",
 "status": "honest"
 },
 "00202C08": {
@@ -28535,6 +28917,13 @@
 "path": "src/work8/lead/matched_1020/0021D924_replace_pragma1126.cpp",
 "status": "honest"
 },
+"0021D9C8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0021D9C8.cpp",
+"status": "honest"
+},
 "0021DA58": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -30074,6 +30463,13 @@
 "path": "src/work8/sol1/002314C0_nw.cpp",
 "status": "honest"
 },
+"00231524": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00231524.c",
+"status": "honest"
+},
 "00231598": {
 "status": "no_source"
 },
@@ -30196,6 +30592,13 @@
 "path": "src/work5/templater/gen/func_00232478.cpp",
 "status": "honest"
 },
+"0023248C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0023248C.c",
+"status": "honest"
+},
 "002324FC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -30222,6 +30625,20 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/002325F8.cpp",
+"status": "honest"
+},
+"002326C0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002326C0.cpp",
+"status": "honest"
+},
+"002327BC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002327BC.cpp",
 "status": "honest"
 },
 "00232BBC": {
@@ -30655,7 +31072,11 @@
 "status": "honest"
 },
 "0023E684": {
-"status": "no_source"
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0023E684.cpp",
+"status": "honest"
 },
 "0023E710": {
 "cc": "4.1/b1049",
@@ -31322,6 +31743,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/002472B0_replace_weak2tmpl_1127.cpp",
+"status": "honest"
+},
+"002473B0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002473B0.c",
 "status": "honest"
 },
 "0024754C": {
@@ -32226,6 +32654,13 @@
 "path": "src/work5/templater/gen/func_00255484.cpp",
 "status": "honest"
 },
+"002552B0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002552B0.c",
+"status": "honest"
+},
 "0025535C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -32765,6 +33200,13 @@
 "path": "src/work7/gpt16/func_002583A0.cpp",
 "status": "honest"
 },
+"00258520": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00258520.c",
+"status": "honest"
+},
 "002585A0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -32777,6 +33219,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt24/func_00258778.cpp",
+"status": "honest"
+},
+"002587A8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002587A8.c",
 "status": "honest"
 },
 "00258830": {
@@ -32817,6 +33266,13 @@
 "path": "src/work7/ds2/f_00258E74.cpp",
 "status": "honest"
 },
+"00258ED4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00258ED4.cpp",
+"status": "honest"
+},
 "00258F24": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -32843,6 +33299,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/002591B4_replace_pragma1126.c",
+"status": "honest"
+},
+"00259214": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00259214.c",
 "status": "honest"
 },
 "00259304": {
@@ -32913,6 +33376,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/templater/gen/func_00259CBC.cpp",
+"status": "honest"
+},
+"00259CC4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00259CC4.c",
 "status": "honest"
 },
 "0025A374": {
@@ -33876,6 +34346,13 @@
 "path": "src/work7/gpt25/best/func_00261C9C.cpp",
 "status": "honest"
 },
+"00261CD0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00261CD0.cpp",
+"status": "honest"
+},
 "00261E28": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --apcs=/fpic",
@@ -34095,6 +34572,20 @@
 "path": "src/work8/lead/matched_1020/0026567C.cpp",
 "status": "honest"
 },
+"00265734": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00265734.cpp",
+"status": "honest"
+},
+"0026579C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0026579C.cpp",
+"status": "honest"
+},
 "00265978": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -34121,6 +34612,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt17/func_00265B38.cpp",
+"status": "honest"
+},
+"00265B48": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00265B48.c",
 "status": "honest"
 },
 "00265B9C": {
@@ -35168,6 +35666,13 @@
 "path": "src/work7/gpt25/best/func_0027B078.cpp",
 "status": "honest"
 },
+"0027B0A8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0027B0A8.cpp",
+"status": "honest"
+},
 "0027BF18": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -35299,6 +35804,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu --inlinemax=20",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/0027E7E4.cpp",
+"status": "honest"
+},
+"0027E864": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0027E864.c",
 "status": "honest"
 },
 "0027E91C": {
@@ -35453,6 +35965,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/00280908_replace_links1126.cpp",
+"status": "honest"
+},
+"00280948": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00280948.cpp",
 "status": "honest"
 },
 "00280B64": {
@@ -36387,6 +36906,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --apcs=/fpic",
 "hack_reasons": [],
 "path": "src/work7/gpt25/best/func_0028AE30_nw.cpp",
+"status": "honest"
+},
+"0028AE5C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0028AE5C.c",
 "status": "honest"
 },
 "0028AFD8": {
@@ -37395,6 +37921,13 @@
 "path": "src/work8/lead/matched_1020/00291A68.cpp",
 "status": "honest"
 },
+"00291A70": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00291A70.c",
+"status": "honest"
+},
 "00291C28": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -38253,7 +38786,11 @@
 "status": "honest"
 },
 "0029788C": {
-"status": "no_source"
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0029788C.cpp",
+"status": "honest"
 },
 "002978EC": {
 "cc": "4.1/b1049",
@@ -39098,6 +39635,13 @@
 "path": "src/work4/agent1/func_001E2800.cpp",
 "status": "honest"
 },
+"0029F948": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0029F948.c",
+"status": "honest"
+},
 "0029F9D0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -39138,6 +39682,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds3/func_002A06C4.cpp",
+"status": "honest"
+},
+"002A0714": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002A0714.cpp",
 "status": "honest"
 },
 "002A0790": {
@@ -39257,6 +39808,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu --inlinemax=20",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/002A18C8.cpp",
+"status": "honest"
+},
+"002A1934": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002A1934.cpp",
 "status": "honest"
 },
 "002A22B4": {
@@ -39612,6 +40170,13 @@
 "path": "src/work5/lead/dtors/func_002AAD7C.cpp",
 "status": "honest"
 },
+"002AB1CC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=ieee_full --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002AB1CC.c",
+"status": "honest"
+},
 "002AB248": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -39742,6 +40307,13 @@
 "path": "src/work7/ds3/func_002ACE08.cpp",
 "status": "honest"
 },
+"002ACE74": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002ACE74.cpp",
+"status": "honest"
+},
 "002ACEE4": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -39833,6 +40405,13 @@
 "path": "src/work8/lead/matched_1020/002AE0E8.cpp",
 "status": "honest"
 },
+"002AE14C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002AE14C.cpp",
+"status": "honest"
+},
 "002AE1BC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -39845,6 +40424,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/002AE214_replace_pragma1126.c",
+"status": "honest"
+},
+"002AE550": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002AE550.c",
 "status": "honest"
 },
 "002AE9B8": {
@@ -39882,6 +40468,13 @@
 "path": "src/work8/lead/matched_1020/002AEA54_replace_pragma1126.c",
 "status": "honest"
 },
+"002AED24": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002AED24.c",
+"status": "honest"
+},
 "002AED68": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -39915,6 +40508,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --apcs=/fpic",
 "hack_reasons": [],
 "path": "src/work7/ds3/func_002AF108_nw.cpp",
+"status": "honest"
+},
+"002AF4DC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002AF4DC.cpp",
 "status": "honest"
 },
 "002AF530": {
@@ -40446,6 +41046,13 @@
 "path": "src/work7/gpt17/func_002B840C.cpp",
 "status": "honest"
 },
+"002B86E4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002B86E4.c",
+"status": "honest"
+},
 "002B8AFC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -40558,6 +41165,13 @@
 "path": "src/work5/templater/gen/func_002BBD74.cpp",
 "status": "honest"
 },
+"002BBE94": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002BBE94.c",
+"status": "honest"
+},
 "002BBF1C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -40584,6 +41198,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/agent8/func_002009A0.cpp",
+"status": "honest"
+},
+"002BC7A4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002BC7A4.cpp",
 "status": "honest"
 },
 "002BC9C8": {
@@ -41251,7 +41872,11 @@
 "status": "honest"
 },
 "002C34A4": {
-"status": "no_source"
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002C34A4.cpp",
+"status": "honest"
 },
 "002C3524": {
 "cc": "4.1/b1049",
@@ -41293,6 +41918,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt17/func_002C40D8.cpp",
+"status": "honest"
+},
+"002C40E4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002C40E4.c",
 "status": "honest"
 },
 "002C41BC": {
@@ -41475,6 +42107,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/agent8/func_002009A0.cpp",
+"status": "honest"
+},
+"002C4B54": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002C4B54.cpp",
 "status": "honest"
 },
 "002C4BC4": {
@@ -41725,11 +42364,25 @@
 "path": "src/work7/ds7/hid_empty.cpp",
 "status": "honest"
 },
+"002C74DC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002C74DC.cpp",
+"status": "honest"
+},
 "002C7520": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/002C7520.cpp",
+"status": "honest"
+},
+"002C76B8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002C76B8.c",
 "status": "honest"
 },
 "002C7768": {
@@ -41751,6 +42404,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/hid_empty.cpp",
+"status": "honest"
+},
+"002C816C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002C816C.c",
 "status": "honest"
 },
 "002C82A0": {
@@ -42026,6 +42686,13 @@
 "path": "src/work8/lead/matched_1020/002CB15C_replace_pragma1126.c",
 "status": "honest"
 },
+"002CB3B0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002CB3B0.cpp",
+"status": "honest"
+},
 "002CB74C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --apcs=/fpic",
@@ -42073,6 +42740,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/fam_big/func_002CBA3C.cpp",
+"status": "honest"
+},
+"002CBAB8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002CBAB8.c",
 "status": "honest"
 },
 "002CBB2C": {
@@ -42835,6 +43509,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/hid_empty.cpp",
+"status": "honest"
+},
+"002D46AC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002D46AC.c",
 "status": "honest"
 },
 "002D4818": {
@@ -43883,6 +44564,13 @@
 "path": "src/work8/lead/matched_1020/002E4A28.cpp",
 "status": "honest"
 },
+"002E4AC4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002E4AC4.c",
+"status": "honest"
+},
 "002E4B50": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -44000,6 +44688,13 @@
 },
 "002E5F04": {
 "status": "no_source"
+},
+"002E5F88": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002E5F88.cpp",
+"status": "honest"
 },
 "002E60E8": {
 "cc": "4.1/b1049",
@@ -44123,6 +44818,13 @@
 "path": "src/work8/lead/matched_1020/002E9358.cpp",
 "status": "honest"
 },
+"002E94F8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002E94F8.cpp",
+"status": "honest"
+},
 "002E96F0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -44135,6 +44837,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/002EA76C_replace_weak2tmpl_1127.cpp",
+"status": "honest"
+},
+"002EB18C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002EB18C.c",
 "status": "honest"
 },
 "002EB308": {
@@ -44292,6 +45001,20 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt25/best/func_002F21D0.cpp",
+"status": "honest"
+},
+"002F21F8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002F21F8.cpp",
+"status": "honest"
+},
+"002F227C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002F227C.cpp",
 "status": "honest"
 },
 "002F2474": {
@@ -44521,6 +45244,13 @@
 "path": "src/work7/ds3/func_002F9FFC.cpp",
 "status": "honest"
 },
+"002FA060": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002FA060.cpp",
+"status": "honest"
+},
 "002FA2AC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -44568,6 +45298,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/lead/dtors/func_002FAF6C.cpp",
+"status": "honest"
+},
+"002FAF84": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002FAF84.c",
 "status": "honest"
 },
 "002FB00C": {
@@ -44711,6 +45448,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt25/best/func_002FC184.cpp",
+"status": "honest"
+},
+"002FC1A8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002FC1A8.cpp",
 "status": "honest"
 },
 "002FC204": {
@@ -45032,7 +45776,11 @@
 "status": "honest"
 },
 "002FEAFC": {
-"status": "no_source"
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/002FEAFC.cpp",
+"status": "honest"
 },
 "002FF5BC": {
 "cc": "4.1/b1049",
@@ -45492,11 +46240,25 @@
 "path": "src/work8/lead/matched_1020/00308378_replace_pragma1126.cpp",
 "status": "honest"
 },
+"00308B08": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00308B08.cpp",
+"status": "honest"
+},
 "003094A0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections -g",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/003094A0_replace_pragma1126.c",
+"status": "honest"
+},
+"00309548": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00309548.cpp",
 "status": "honest"
 },
 "003096D8": {
@@ -45741,6 +46503,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt17/func_0030E0F0.cpp",
+"status": "honest"
+},
+"0030E120": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0030E120.cpp",
 "status": "honest"
 },
 "0030E1CC": {
@@ -46036,6 +46805,13 @@
 "path": "src/work8/opus_tp3b/func_00314978.cpp",
 "status": "honest"
 },
+"00314A98": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00314A98.cpp",
+"status": "honest"
+},
 "00314B0C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -46324,6 +47100,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/0031951C_replace_pragma1126.c",
+"status": "honest"
+},
+"00319594": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00319594.c",
 "status": "honest"
 },
 "00319624": {
@@ -46872,6 +47655,13 @@
 "path": "src/work5/templater/gen/func_00320EBC.cpp",
 "status": "honest"
 },
+"00320EC4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00320EC4.cpp",
+"status": "honest"
+},
 "00320F20": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -47159,6 +47949,13 @@
 "path": "src/work5/templater/gen/func_00323A70.cpp",
 "status": "honest"
 },
+"00323A80": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00323A80.c",
+"status": "honest"
+},
 "00323B2C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -47326,6 +48123,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/sol2/session3/00325664.cpp",
+"status": "honest"
+},
+"00325AB0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00325AB0.cpp",
 "status": "honest"
 },
 "00325B1C": {
@@ -47821,7 +48625,11 @@
 "status": "honest"
 },
 "0032EF0C": {
-"status": "no_source"
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0032EF0C.cpp",
+"status": "honest"
 },
 "0032F46C": {
 "cc": "4.1/b1049",
@@ -48068,6 +48876,13 @@
 "path": "src/work5/templater/gen/func_00332220.cpp",
 "status": "honest"
 },
+"0033222C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0033222C.cpp",
+"status": "honest"
+},
 "003323DC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -48087,6 +48902,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/templater/gen/func_00332594.cpp",
+"status": "honest"
+},
+"003325A0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003325A0.cpp",
 "status": "honest"
 },
 "00332680": {
@@ -48117,6 +48939,13 @@
 "path": "src/work7/ds7/hid_empty.cpp",
 "status": "honest"
 },
+"0033276C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0033276C.c",
+"status": "honest"
+},
 "003327FC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu --inlinemax=20",
@@ -48143,6 +48972,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds4/f_332840.cpp",
+"status": "honest"
+},
+"00332AB8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00332AB8.cpp",
 "status": "honest"
 },
 "0033395C": {
@@ -48971,6 +49807,13 @@
 "path": "src/work8/opus_tiny/f34122C.cpp",
 "status": "honest"
 },
+"00341240": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00341240.cpp",
+"status": "honest"
+},
 "003413DC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -49406,6 +50249,13 @@
 "path": "src/work8/audit_reloc/fix/src/00351FBC.cpp",
 "status": "honest"
 },
+"00351FC0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00351FC0.c",
+"status": "honest"
+},
 "00352128": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -49486,7 +50336,11 @@
 "status": "honest"
 },
 "003540D8": {
-"status": "no_source"
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/fpic -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003540D8.cpp",
+"status": "honest"
 },
 "00354558": {
 "cc": "4.1/b1049",
@@ -50817,6 +51671,13 @@
 "path": "src/work8/lead/matched_1020/0036772C_replace_pragma1126.c",
 "status": "honest"
 },
+"003677EC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003677EC.c",
+"status": "honest"
+},
 "00367AD0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -50906,6 +51767,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/00368BB4_replace_pragma1126.c",
+"status": "honest"
+},
+"00368C3C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/fpic -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00368C3C.cpp",
 "status": "honest"
 },
 "003693A0": {
@@ -51078,6 +51946,13 @@
 "path": "src/work7/gpt18/func_0036BA20.cpp",
 "status": "honest"
 },
+"0036BDF4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0036BDF4.cpp",
+"status": "honest"
+},
 "0036BE48": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -51128,6 +52003,13 @@
 ],
 "path": "src/work8/opus1/0036C0B0.cpp",
 "status": "hack"
+},
+"0036C1E4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0036C1E4.cpp",
+"status": "honest"
 },
 "0036C2B8": {
 "cc": "4.1/b1049",
@@ -51325,6 +52207,13 @@
 "path": "src/work4/agent5/b6/func_001E6948.cpp",
 "status": "honest"
 },
+"0036DAF4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0036DAF4.cpp",
+"status": "honest"
+},
 "0036DB84": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -51456,6 +52345,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt18/func_0036FA1C.cpp",
+"status": "honest"
+},
+"003704C8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003704C8.cpp",
 "status": "honest"
 },
 "0037055C": {
@@ -51927,6 +52823,13 @@
 "path": "src/work8/lead/matched_1020/00374EF4_replace_semfix_1128.c",
 "status": "honest"
 },
+"00375288": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00375288.c",
+"status": "honest"
+},
 "003752F8": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -51946,6 +52849,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work4/agent1/func_001E2800.cpp",
+"status": "honest"
+},
+"00375E3C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00375E3C.cpp",
 "status": "honest"
 },
 "00375F5C": {
@@ -52413,6 +53323,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt18/func_0037BAAC.cpp",
+"status": "honest"
+},
+"0037BAD4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0037BAD4.c",
 "status": "honest"
 },
 "0037BCCC": {
@@ -52981,6 +53898,13 @@
 "path": "src/work7/ds7/hid_empty.cpp",
 "status": "honest"
 },
+"003862F0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003862F0.c",
+"status": "honest"
+},
 "00386368": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -53393,6 +54317,13 @@
 "path": "src/work7/gpt18/func_0038A928.cpp",
 "status": "honest"
 },
+"0038A948": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0038A948.c",
+"status": "honest"
+},
 "0038AF14": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -53671,6 +54602,13 @@
 "path": "src/work7/gpt18/func_003907DC.cpp",
 "status": "honest"
 },
+"003907F4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003907F4.c",
+"status": "honest"
+},
 "00390888": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -53899,6 +54837,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/audit_reloc/fix/src/00394FCC.cpp",
+"status": "honest"
+},
+"00395E88": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00395E88.cpp",
 "status": "honest"
 },
 "00395FC0": {
@@ -55114,7 +56059,11 @@
 "status": "honest"
 },
 "003A3AC0": {
-"status": "no_source"
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003A3AC0.c",
+"status": "honest"
 },
 "003A3B7C": {
 "cc": "4.1/b1049",
@@ -55680,6 +56629,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/nm3/v_3ab9_both.cpp",
+"status": "honest"
+},
+"003AB9D8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003AB9D8.c",
 "status": "honest"
 },
 "003ABA30": {
@@ -56916,6 +57872,13 @@
 "path": "src/work7/gpt18/func_003B6ECC.cpp",
 "status": "honest"
 },
+"003B7144": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003B7144.c",
+"status": "honest"
+},
 "003B7200": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -57154,6 +58117,13 @@
 "path": "src/work7/ds7/hid_empty.cpp",
 "status": "honest"
 },
+"003B9A8C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003B9A8C.c",
+"status": "honest"
+},
 "003B9F40": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -57173,6 +58143,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt26/func_003BA210.cpp",
+"status": "honest"
+},
+"003BA244": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003BA244.cpp",
 "status": "honest"
 },
 "003BA330": {
@@ -57201,6 +58178,20 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/hid_empty.cpp",
+"status": "honest"
+},
+"003BA500": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003BA500.c",
+"status": "honest"
+},
+"003BA5B0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003BA5B0.cpp",
 "status": "honest"
 },
 "003BA668": {
@@ -58142,6 +59133,13 @@
 "path": "src/work8/lead/matched_1020/003C1C74_replace_pragma1126.c",
 "status": "honest"
 },
+"003C1EA0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003C1EA0.c",
+"status": "honest"
+},
 "003C1EEC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -59018,6 +60016,13 @@
 "path": "src/work7/gpt18/func_003CC124.cpp",
 "status": "honest"
 },
+"003CC1E4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003CC1E4.c",
+"status": "honest"
+},
 "003CC230": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -59065,6 +60070,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt26/func_003CD350.cpp",
+"status": "honest"
+},
+"003CD388": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003CD388.c",
 "status": "honest"
 },
 "003CD524": {
@@ -59251,6 +60263,13 @@
 "path": "src/work8/lead/matched_1020/003CE8AC.cpp",
 "status": "honest"
 },
+"003CE8BC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003CE8BC.c",
+"status": "honest"
+},
 "003CEACC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -59319,6 +60338,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/003D0ACC_replace_pragma1126.c",
+"status": "honest"
+},
+"003D0B10": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003D0B10.c",
 "status": "honest"
 },
 "003D0FA4": {
@@ -59618,6 +60644,20 @@
 "path": "src/work7/ds4/f_3D239C.cpp",
 "status": "honest"
 },
+"003D2410": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003D2410.c",
+"status": "honest"
+},
+"003D2490": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003D2490.c",
+"status": "honest"
+},
 "003D252C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -59686,6 +60726,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/003D2908.cpp",
+"status": "honest"
+},
+"003D290C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003D290C.cpp",
 "status": "honest"
 },
 "003D297C": {
@@ -59919,6 +60966,13 @@
 "path": "src/work8/lead/matched_1020/003D4C40_replace_pragma1126.c",
 "status": "honest"
 },
+"003D4D38": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003D4D38.c",
+"status": "honest"
+},
 "003D4DFC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -59987,6 +61041,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt18/func_003D5710.cpp",
+"status": "honest"
+},
+"003D57CC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003D57CC.c",
 "status": "honest"
 },
 "003D59C0": {
@@ -60367,6 +61428,20 @@
 "path": "src/work7/ds4/f_3D9B18.cpp",
 "status": "honest"
 },
+"003DA0A0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003DA0A0.c",
+"status": "honest"
+},
+"003DA464": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003DA464.cpp",
+"status": "honest"
+},
 "003DA5D8": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -60515,6 +61590,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/003DBD0C.cpp",
+"status": "honest"
+},
+"003DBD18": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003DBD18.c",
 "status": "honest"
 },
 "003DBD8C": {
@@ -60865,6 +61947,20 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt18/func_003DDE0C.cpp",
+"status": "honest"
+},
+"003DDE34": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003DDE34.cpp",
+"status": "honest"
+},
+"003DDE84": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003DDE84.c",
 "status": "honest"
 },
 "003DDF70": {
@@ -61555,6 +62651,13 @@
 "path": "src/work8/game_re2/float/hacks/pass/dehacked/003E2230.cpp",
 "status": "honest"
 },
+"003E2298": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003E2298.cpp",
+"status": "honest"
+},
 "003E22CC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -61588,6 +62691,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/templater/gen/func_003E2E74.cpp",
+"status": "honest"
+},
+"003E30DC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003E30DC.c",
 "status": "honest"
 },
 "003E31E4": {
@@ -61877,6 +62987,13 @@
 "path": "src/work7/gpt27/func_003E535C.cpp",
 "status": "honest"
 },
+"003E5414": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003E5414.c",
+"status": "honest"
+},
 "003E564C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --apcs=/fpic",
@@ -61918,6 +63035,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/003E60D4.c",
+"status": "honest"
+},
+"003E65BC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003E65BC.c",
 "status": "honest"
 },
 "003E6600": {
@@ -62025,6 +63149,13 @@
 "path": "src/work8/lead/matched_1020/003EA524.cpp",
 "status": "honest"
 },
+"003EAA08": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003EAA08.c",
+"status": "honest"
+},
 "003EB73C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -62044,6 +63175,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/hid_empty.cpp",
+"status": "honest"
+},
+"003ECB98": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003ECB98.c",
 "status": "honest"
 },
 "003EE348": {
@@ -62277,6 +63415,13 @@
 "path": "src/work8/lead/matched_1020/003F4680_replace_pragma1126.c",
 "status": "honest"
 },
+"003F4D34": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003F4D34.c",
+"status": "honest"
+},
 "003F4E30": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -62396,6 +63541,13 @@
 "path": "src/work5/templater/gen/func_003F8660.cpp",
 "status": "honest"
 },
+"003F99B8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/softfp -O2 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003F99B8.cpp",
+"status": "honest"
+},
 "003F9A00": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -62459,6 +63611,13 @@
 "path": "src/work7/ds7/hid/auto_003fa688_0.cpp",
 "status": "honest"
 },
+"003FAEF8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003FAEF8.c",
+"status": "honest"
+},
 "003FB198": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -62466,11 +63625,25 @@
 "path": "src/work7/gpt19/func_003FB198.cpp",
 "status": "honest"
 },
+"003FB500": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003FB500.c",
+"status": "honest"
+},
 "003FB53C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/hid/_bulk_00103c0c.cpp",
+"status": "honest"
+},
+"003FBE8C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003FBE8C.cpp",
 "status": "honest"
 },
 "003FC2D0": {
@@ -62508,11 +63681,25 @@
 "path": "src/work7/ds5/func_003FD6D8.cpp",
 "status": "honest"
 },
+"003FD888": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003FD888.c",
+"status": "honest"
+},
 "003FD92C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/templater/gen/func_003FD92C.cpp",
+"status": "honest"
+},
+"003FD944": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003FD944.c",
 "status": "honest"
 },
 "003FDD44": {
@@ -62555,6 +63742,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt19/func_003FDE0C.cpp",
+"status": "honest"
+},
+"003FDF90": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/003FDF90.cpp",
 "status": "honest"
 },
 "003FDFF4": {
@@ -62725,6 +63919,13 @@
 "path": "src/work7/ds7/hid_empty.cpp",
 "status": "honest"
 },
+"0040001C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0040001C.c",
+"status": "honest"
+},
 "004001B4": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -62744,6 +63945,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt19/func_00400634.cpp",
+"status": "honest"
+},
+"00400690": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00400690.cpp",
 "status": "honest"
 },
 "0040071C": {
@@ -62845,6 +64053,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds5/func_00404500.cpp",
+"status": "honest"
+},
+"00404600": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00404600.cpp",
 "status": "honest"
 },
 "00404CC8": {
@@ -62966,6 +64181,13 @@
 "path": "src/work5/templater/gen/func_00407524.cpp",
 "status": "honest"
 },
+"00407788": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00407788.c",
+"status": "honest"
+},
 "00407880": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -63055,6 +64277,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt19/func_00407B38.cpp",
+"status": "honest"
+},
+"00407C6C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00407C6C.c",
 "status": "honest"
 },
 "00407CB8": {
@@ -63347,6 +64576,13 @@
 "path": "src/work7/ds5/func_00409C60.cpp",
 "status": "honest"
 },
+"00409D30": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00409D30.c",
+"status": "honest"
+},
 "00409D68": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -63394,6 +64630,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt27/func_0040A32C.cpp",
+"status": "honest"
+},
+"0040B738": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0040B738.c",
 "status": "honest"
 },
 "0040C55C": {
@@ -63515,6 +64758,13 @@
 "path": "src/work8/nm1/fh_0040D048.cpp",
 "status": "honest"
 },
+"0040D0F0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0040D0F0.cpp",
+"status": "honest"
+},
 "0040D144": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -63534,6 +64784,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/templater/gen/func_0040D5EC.cpp",
+"status": "honest"
+},
+"0040D5F4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0040D5F4.c",
 "status": "honest"
 },
 "0040D650": {
@@ -63562,6 +64819,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds5/f_0040D818.cpp",
+"status": "honest"
+},
+"0040D864": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0040D864.c",
 "status": "honest"
 },
 "0040D8C0": {
@@ -63655,6 +64919,13 @@
 "path": "src/work5/templater/gen/func_0040DA2C.cpp",
 "status": "honest"
 },
+"0040DA3C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/fpic -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0040DA3C.c",
+"status": "honest"
+},
 "0040DB44": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -63685,6 +64956,13 @@
 ],
 "path": "src/work8/perm_local/imported/func_0040E1BC.cpp",
 "status": "hack"
+},
+"0040E208": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0040E208.cpp",
+"status": "honest"
 },
 "0040E2D0": {
 "cc": "4.1/b1049",
@@ -63779,11 +65057,25 @@
 "path": "src/work7/ds5/func_0040EAA4.cpp",
 "status": "honest"
 },
+"0040EBA8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0040EBA8.cpp",
+"status": "honest"
+},
 "0040ED7C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/0040ED7C_replace_pragma1126.c",
+"status": "honest"
+},
+"0040EE34": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0040EE34.cpp",
 "status": "honest"
 },
 "0040EF34": {
@@ -64040,6 +65332,13 @@
 "path": "src/work5/templater/gen/func_00410AA8.cpp",
 "status": "honest"
 },
+"00410AB8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00410AB8.c",
+"status": "honest"
+},
 "00410AF8": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -64129,6 +65428,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds5/f_00412814.cpp",
+"status": "honest"
+},
+"0041297C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0041297C.c",
 "status": "honest"
 },
 "004129E0": {
@@ -64343,6 +65649,13 @@
 "path": "src/work7/ds5/v_4137e4b.cpp",
 "status": "honest"
 },
+"00413810": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00413810.cpp",
+"status": "honest"
+},
 "004139B0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -64428,6 +65741,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt27/func_00414490.cpp",
+"status": "honest"
+},
+"004144B8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004144B8.c",
 "status": "honest"
 },
 "0041450C": {
@@ -64724,6 +66044,13 @@
 "path": "src/work7/ds5/func_004171AC.cpp",
 "status": "honest"
 },
+"00417598": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00417598.c",
+"status": "honest"
+},
 "00417690": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -64799,6 +66126,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/hid/vc_417DC0.cpp",
+"status": "honest"
+},
+"00417DE4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00417DE4.c",
 "status": "honest"
 },
 "00417E80": {
@@ -65025,6 +66359,13 @@
 "path": "src/work8/lead/matched_1020/00419A80_replace_typed3.cpp",
 "status": "honest"
 },
+"00419B40": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00419B40.cpp",
+"status": "honest"
+},
 "00419BB0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu",
@@ -65193,11 +66534,32 @@
 "path": "src/work7/gpt19/func_0041BAEC.cpp",
 "status": "honest"
 },
+"0041BB9C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0041BB9C.cpp",
+"status": "honest"
+},
 "0041BC20": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/0041BC20_replace_weak2tmpl_1127.cpp",
+"status": "honest"
+},
+"0041BC38": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0041BC38.cpp",
+"status": "honest"
+},
+"0041BCC8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0041BCC8.cpp",
 "status": "honest"
 },
 "0041BD78": {
@@ -65403,6 +66765,13 @@
 "path": "src/work7/gpt27/func_0041D66C.cpp",
 "status": "honest"
 },
+"0041D698": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0041D698.c",
+"status": "honest"
+},
 "0041D754": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -65461,6 +66830,13 @@
 "path": "src/work7/gpt27/func_0041D858.cpp",
 "status": "honest"
 },
+"0041D908": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0041D908.c",
+"status": "honest"
+},
 "0041DB10": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -65473,6 +66849,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds5/func_0041DB94.cpp",
+"status": "honest"
+},
+"0041DBD0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0041DBD0.c",
 "status": "honest"
 },
 "0041DCAC": {
@@ -65811,6 +67194,13 @@
 "path": "src/work7/gpt19/func_0042125C.cpp",
 "status": "honest"
 },
+"0042128C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0042128C.c",
+"status": "honest"
+},
 "004212DC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -65823,6 +67213,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/hid/_bulk_00103c0c.cpp",
+"status": "honest"
+},
+"004215C8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004215C8.c",
 "status": "honest"
 },
 "004217C0": {
@@ -66445,7 +67842,11 @@
 "status": "honest"
 },
 "00425C38": {
-"status": "no_source"
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00425C38.c",
+"status": "honest"
 },
 "00425D20": {
 "cc": "4.1/b1049",
@@ -66937,6 +68338,13 @@
 "path": "src/work8/lead/matched_1020/00429FCC_replace_pragma1126.c",
 "status": "honest"
 },
+"004302B8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004302B8.c",
+"status": "honest"
+},
 "00431F28": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -67024,6 +68432,13 @@
 "path": "src/work8/lead/matched_1020/00434C3C.cpp",
 "status": "honest"
 },
+"004355D4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004355D4.cpp",
+"status": "honest"
+},
 "0043560C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -67064,6 +68479,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/auto/var/v_00436438_from_00101F74.cpp",
+"status": "honest"
+},
+"00436444": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00436444.c",
 "status": "honest"
 },
 "00436700": {
@@ -67904,6 +69326,13 @@
 "path": "src/work7/ds7/hid_empty.cpp",
 "status": "honest"
 },
+"0043DA74": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0043DA74.c",
+"status": "honest"
+},
 "0043DAD0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -68698,6 +70127,13 @@
 "path": "src/work8/lead/matched_1020/0044578C_replace_tools4f_1127.cpp",
 "status": "honest"
 },
+"00445EDC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00445EDC.cpp",
+"status": "honest"
+},
 "00445FC4": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -68733,6 +70169,20 @@
 "path": "src/work8/audit_reloc/fix/src/00446B50.cpp",
 "status": "honest"
 },
+"00446B60": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00446B60.c",
+"status": "honest"
+},
+"00446D0C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00446D0C.c",
+"status": "honest"
+},
 "00446DEC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -68766,6 +70216,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/hid_empty.cpp",
+"status": "honest"
+},
+"00448244": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00448244.cpp",
 "status": "honest"
 },
 "00448354": {
@@ -68845,6 +70302,13 @@
 "path": "src/work8/lead/matched_1020/0044A238_replace_pragma1126.c",
 "status": "honest"
 },
+"0044A9F8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0044A9F8.c",
+"status": "honest"
+},
 "0044AD64": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -68854,6 +70318,13 @@
 ],
 "path": "src/work8/sol2/session6/0044AD64.c",
 "status": "hack"
+},
+"0044AE1C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0044AE1C.cpp",
+"status": "honest"
 },
 "0044AEC8": {
 "cc": "4.1/b1049",
@@ -69279,6 +70750,13 @@
 "path": "src/work7/ds5/func_00451C20.cpp",
 "status": "honest"
 },
+"00451FA0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00451FA0.c",
+"status": "honest"
+},
 "00451FF0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -69485,11 +70963,25 @@
 "path": "src/work7/gpt27/func_00454270.cpp",
 "status": "honest"
 },
+"00454298": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00454298.c",
+"status": "honest"
+},
 "00454B50": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/sol1/00454B50.cpp",
+"status": "honest"
+},
+"00454B94": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00454B94.c",
 "status": "honest"
 },
 "00454C38": {
@@ -69551,6 +71043,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/004557A0_replace_hsweep1_1127.cpp",
+"status": "honest"
+},
+"00455818": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00455818.c",
 "status": "honest"
 },
 "00455A1C": {
@@ -70384,6 +71883,13 @@
 "path": "src/work8/perm_local/imported/func_00462548.c",
 "status": "hack"
 },
+"00462590": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00462590.cpp",
+"status": "honest"
+},
 "004626B4": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -70403,6 +71909,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/00462800.cpp",
+"status": "honest"
+},
+"004628B0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004628B0.cpp",
 "status": "honest"
 },
 "00462A34": {
@@ -70619,6 +72132,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/00468D5C_replace_arity2.cpp",
+"status": "honest"
+},
+"004696DC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004696DC.c",
 "status": "honest"
 },
 "00469738": {
@@ -71088,6 +72608,13 @@
 "path": "src/work8/doctor_srv/func_0046EB54.cpp",
 "status": "honest"
 },
+"0046EB80": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0046EB80.c",
+"status": "honest"
+},
 "0046EC74": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -71548,6 +73075,13 @@
 "path": "src/work5/templater/gen/func_004745C8.cpp",
 "status": "honest"
 },
+"00474728": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00474728.c",
+"status": "honest"
+},
 "00474780": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -71880,6 +73414,13 @@
 "path": "src/work8/lead/matched_1020/00476180_replace_donor_alias.cpp",
 "status": "honest"
 },
+"004761F8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004761F8.cpp",
+"status": "honest"
+},
 "00476290": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -72137,6 +73678,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/hid_empty.cpp",
+"status": "honest"
+},
+"00479E24": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00479E24.c",
 "status": "honest"
 },
 "00479E74": {
@@ -73197,6 +74745,13 @@
 "path": "src/work7/ds7/hid_empty.cpp",
 "status": "honest"
 },
+"0048798C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0048798C.c",
+"status": "honest"
+},
 "00487A0C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -73439,7 +74994,11 @@
 "status": "honest"
 },
 "00489C30": {
-"status": "no_source"
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00489C30.c",
+"status": "honest"
 },
 "00489CA0": {
 "cc": "4.1/b1049",
@@ -73516,6 +75075,20 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt19/func_0048A134.cpp",
+"status": "honest"
+},
+"0048A16C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0048A16C.c",
+"status": "honest"
+},
+"0048A1AC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0048A1AC.c",
 "status": "honest"
 },
 "0048A1EC": {
@@ -73849,6 +75422,13 @@
 "path": "src/work5/templater/gen/func_0048BD2C.cpp",
 "status": "honest"
 },
+"0048BDDC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0048BDDC.c",
+"status": "honest"
+},
 "0048BFBC": {
 "status": "excluded_library"
 },
@@ -74041,6 +75621,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/templater/gen/func_0048C980.cpp",
+"status": "honest"
+},
+"0048C990": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0048C990.cpp",
 "status": "honest"
 },
 "0048CBFC": {
@@ -74311,6 +75898,13 @@
 "path": "src/work7/gpt19/func_0048E128.cpp",
 "status": "honest"
 },
+"0048E398": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0048E398.c",
+"status": "honest"
+},
 "0048E43C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -74337,6 +75931,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/hid_empty.cpp",
+"status": "honest"
+},
+"0048E670": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0048E670.cpp",
 "status": "honest"
 },
 "0048E718": {
@@ -74421,6 +76022,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/H2/func_0048EB80.cpp",
+"status": "honest"
+},
+"0048EBE8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0048EBE8.c",
 "status": "honest"
 },
 "0048ECF0": {
@@ -74825,6 +76433,13 @@
 "path": "src/work8/audit_reloc/fix/src/00490CA8.cpp",
 "status": "honest"
 },
+"00490F34": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00490F34.c",
+"status": "honest"
+},
 "0049105C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -74900,6 +76515,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/004916EC.cpp",
+"status": "honest"
+},
+"00491AFC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00491AFC.cpp",
 "status": "honest"
 },
 "0049224C": {
@@ -75527,6 +77149,13 @@
 "path": "src/work7/gpt28/func_00496F2C.cpp",
 "status": "honest"
 },
+"00496FEC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00496FEC.c",
+"status": "honest"
+},
 "0049816C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -75781,6 +77410,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt20/func_0049AAC8.cpp",
+"status": "honest"
+},
+"0049AB00": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0049AB00.c",
 "status": "honest"
 },
 "0049AD24": {
@@ -76142,6 +77778,13 @@
 "path": "src/work8/lead/matched_1020/0049EC8C_replace_pragma1126.c",
 "status": "honest"
 },
+"0049ED20": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0049ED20.c",
+"status": "honest"
+},
 "0049EE00": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -76175,6 +77818,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt20/func_0049F414.cpp",
+"status": "honest"
+},
+"0049F434": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0049F434.c",
 "status": "honest"
 },
 "0049F5A8": {
@@ -76331,6 +77981,13 @@
 "path": "src/work7/ds7/hid_empty.cpp",
 "status": "honest"
 },
+"0049FAD8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0049FAD8.cpp",
+"status": "honest"
+},
 "0049FB60": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -76448,6 +78105,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt28/func_004A0570.cpp",
+"status": "honest"
+},
+"004A064C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004A064C.c",
 "status": "honest"
 },
 "004A06A0": {
@@ -76830,6 +78494,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/hid/tick_4a3bf8.cpp",
+"status": "honest"
+},
+"004A3C5C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004A3C5C.c",
 "status": "honest"
 },
 "004A423C": {
@@ -77252,6 +78923,13 @@
 "path": "src/work7/gpt28/func_004A8304.cpp",
 "status": "honest"
 },
+"004A872C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004A872C.cpp",
+"status": "honest"
+},
 "004A8D80": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -77580,6 +79258,13 @@
 "path": "src/work7/gpt15/variants/0012E744/v0.cpp",
 "status": "honest"
 },
+"004B3B10": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004B3B10.c",
+"status": "honest"
+},
 "004B3EE4": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --apcs=/fpic",
@@ -77842,6 +79527,13 @@
 "path": "src/work8/lead/matched_1020/004BB688_replace_pragma1126.c",
 "status": "honest"
 },
+"004BBB88": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004BBB88.cpp",
+"status": "honest"
+},
 "004BC12C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -77986,6 +79678,13 @@
 "path": "src/work7/ds7/hid_empty.cpp",
 "status": "honest"
 },
+"004BD6EC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004BD6EC.c",
+"status": "honest"
+},
 "004BD780": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -78040,6 +79739,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/004BDBAC_replace_pragma1126.c",
+"status": "honest"
+},
+"004BDC4C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004BDC4C.c",
 "status": "honest"
 },
 "004BDCE0": {
@@ -78156,6 +79862,13 @@
 "path": "src/work8/audit_reloc/fix/src/004BFF4C.cpp",
 "status": "honest"
 },
+"004BFFC4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004BFFC4.cpp",
+"status": "honest"
+},
 "004C006C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -78241,6 +79954,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds6/func_004C0C80.cpp",
+"status": "honest"
+},
+"004C0CC4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004C0CC4.c",
 "status": "honest"
 },
 "004C0D70": {
@@ -79025,6 +80745,13 @@
 "path": "src/work8/nm3/f_004CD40C.cpp",
 "status": "honest"
 },
+"004CD45C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004CD45C.cpp",
+"status": "honest"
+},
 "004CD4CC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -79074,6 +80801,13 @@
 "path": "src/work7/ds6/func_004CDA44.cpp",
 "status": "honest"
 },
+"004CDB2C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004CDB2C.cpp",
+"status": "honest"
+},
 "004CE004": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -79107,6 +80841,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt20/func_004CEAC0.cpp",
+"status": "honest"
+},
+"004CF3AC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004CF3AC.cpp",
 "status": "honest"
 },
 "004CF468": {
@@ -79177,6 +80918,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt20/func_004D02B0.cpp",
+"status": "honest"
+},
+"004D02E8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004D02E8.cpp",
 "status": "honest"
 },
 "004D0804": {
@@ -79762,6 +81510,20 @@
 "path": "src/work8/lead/matched_1020/004DCD98.cpp",
 "status": "honest"
 },
+"004DCFDC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004DCFDC.c",
+"status": "honest"
+},
+"004DD20C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004DD20C.c",
+"status": "honest"
+},
 "004DD2D4": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -79877,6 +81639,13 @@
 "path": "src/work7/ds7/hid_empty.cpp",
 "status": "honest"
 },
+"004E0490": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004E0490.cpp",
+"status": "honest"
+},
 "004E0AC8": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -79896,6 +81665,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt28/func_004E0CC8.cpp",
+"status": "honest"
+},
+"004E0E44": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004E0E44.cpp",
 "status": "honest"
 },
 "004E0FB4": {
@@ -80210,6 +81986,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds6/func_004E71B0.cpp",
+"status": "honest"
+},
+"004E7460": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004E7460.cpp",
 "status": "honest"
 },
 "004E74E8": {
@@ -81125,6 +82908,13 @@
 "path": "src/work8/lead/matched_1020/004EDC5C_replace_pragma1126.c",
 "status": "honest"
 },
+"004EDC9C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004EDC9C.c",
+"status": "honest"
+},
 "004EDD00": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -81330,6 +83120,13 @@
 "path": "src/work8/lead/matched_1020/004F0678_replace_flags_1128.c",
 "status": "honest"
 },
+"004F0864": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004F0864.cpp",
+"status": "honest"
+},
 "004F1108": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -81433,6 +83230,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/004F2E24.cpp",
+"status": "honest"
+},
+"004F2E68": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004F2E68.c",
 "status": "honest"
 },
 "004F31D8": {
@@ -81641,6 +83445,13 @@
 "path": "src/work7/ds6/func_004F7E20.cpp",
 "status": "honest"
 },
+"004F8184": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004F8184.cpp",
+"status": "honest"
+},
 "004F81E4": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -81795,6 +83606,13 @@
 "path": "src/work5/templater/gen/func_004F9594.cpp",
 "status": "honest"
 },
+"004F95A0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004F95A0.cpp",
+"status": "honest"
+},
 "004F9874": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -81814,6 +83632,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds6/func_004F9FC4.cpp",
+"status": "honest"
+},
+"004FA000": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004FA000.cpp",
 "status": "honest"
 },
 "004FA0B8": {
@@ -82349,6 +84174,20 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds6/func_004FCDF4.cpp",
+"status": "honest"
+},
+"004FCEDC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004FCEDC.c",
+"status": "honest"
+},
+"004FCF20": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/004FCF20.c",
 "status": "honest"
 },
 "004FCFC8": {
@@ -82996,6 +84835,13 @@
 "path": "src/work8/lead/matched_1020/00503368.cpp",
 "status": "honest"
 },
+"0050389C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0050389C.cpp",
+"status": "honest"
+},
 "0050393C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -83606,6 +85452,13 @@
 "path": "src/work7/gpt28/func_00512B50.cpp",
 "status": "honest"
 },
+"00512B7C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00512B7C.cpp",
+"status": "honest"
+},
 "00512C00": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -83632,6 +85485,20 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/00512D50.cpp",
+"status": "honest"
+},
+"00512E74": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00512E74.c",
+"status": "honest"
+},
+"00512EE4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00512EE4.cpp",
 "status": "honest"
 },
 "00512F80": {
@@ -84016,6 +85883,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/templater/gen/func_00518488.cpp",
+"status": "honest"
+},
+"00518B3C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00518B3C.cpp",
 "status": "honest"
 },
 "00518BBC": {
@@ -84572,6 +86446,13 @@
 "path": "src/work5/templater/gen/func_0051B7C4.cpp",
 "status": "honest"
 },
+"0051B7D8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0051B7D8.c",
+"status": "honest"
+},
 "0051B874": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -84980,6 +86861,13 @@
 "path": "src/work7/ds7/hid/_bulk_0010be38.cpp",
 "status": "honest"
 },
+"0051D3EC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0051D3EC.c",
+"status": "honest"
+},
 "0051D50C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -84992,6 +86880,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt20/func_0051D514.cpp",
+"status": "honest"
+},
+"0051D588": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0051D588.c",
 "status": "honest"
 },
 "0051D5BC": {
@@ -85872,6 +87767,13 @@
 "path": "src/work8/lead/matched_1020/005229E8_replace_pragma1126.c",
 "status": "honest"
 },
+"00522B68": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00522B68.c",
+"status": "honest"
+},
 "00522E00": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --condexec_maxinstrlifted=2",
@@ -85998,6 +87900,13 @@
 "path": "src/work5/templater/gen/func_005237F8.cpp",
 "status": "honest"
 },
+"00523800": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00523800.c",
+"status": "honest"
+},
 "00523848": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -86013,7 +87922,11 @@
 "status": "honest"
 },
 "00523894": {
-"status": "no_source"
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00523894.cpp",
+"status": "honest"
 },
 "005238E4": {
 "cc": "4.1/b1049",
@@ -86187,6 +88100,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt28/func_005246D8.cpp",
+"status": "honest"
+},
+"00524708": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00524708.c",
 "status": "honest"
 },
 "00524778": {
@@ -86957,6 +88877,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/sol2/bodies/0052C728_7.cpp",
+"status": "honest"
+},
+"0052C784": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0052C784.cpp",
 "status": "honest"
 },
 "0052C838": {
@@ -87967,6 +89894,13 @@
 "path": "src/work8/lead/matched_1020/00533C74_replace_gnu_p5_rtti_rest.cpp",
 "status": "honest"
 },
+"00533CD4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/fpic -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00533CD4.cpp",
+"status": "honest"
+},
 "00533D34": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -88595,6 +90529,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt20/func_005399F0.cpp",
+"status": "honest"
+},
+"005399F8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/005399F8.cpp",
 "status": "honest"
 },
 "00539A74": {
@@ -89411,6 +91352,13 @@
 "path": "src/work8/nm1/r_0053F400.cpp",
 "status": "honest"
 },
+"0053F418": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0053F418.c",
+"status": "honest"
+},
 "0053F480": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -89724,6 +91672,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/005400C4_replace_pragma1126.c",
+"status": "honest"
+},
+"0054012C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0054012C.c",
 "status": "honest"
 },
 "00540198": {
@@ -90165,6 +92120,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt21/func_00542A9C.cpp",
+"status": "honest"
+},
+"00542AB4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00542AB4.cpp",
 "status": "honest"
 },
 "00542B24": {
@@ -91185,6 +93147,13 @@
 "path": "src/work7/gpt21/func_00548CB4.cpp",
 "status": "honest"
 },
+"00548E78": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00548E78.cpp",
+"status": "honest"
+},
 "00548EBC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -92188,6 +94157,13 @@
 "path": "src/work8/audit_reloc/fix/src/0054EB78.cpp",
 "status": "honest"
 },
+"0054EB88": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0054EB88.c",
+"status": "honest"
+},
 "0054EBE0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -92701,6 +94677,13 @@
 "path": "src/work7/gpt21/func_00552FC0.cpp",
 "status": "honest"
 },
+"00552FDC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00552FDC.cpp",
+"status": "honest"
+},
 "00553058": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -93028,6 +95011,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/audit_reloc/fix/src/00555CF8.cpp",
+"status": "honest"
+},
+"00555CFC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00555CFC.cpp",
 "status": "honest"
 },
 "00555DF4": {
@@ -93767,6 +95757,13 @@
 "path": "src/work7/ds7/chain6base.cpp",
 "status": "honest"
 },
+"005582E8": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/005582E8.cpp",
+"status": "honest"
+},
 "005583F8": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -93828,6 +95825,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/00558B24_replace_weak2tmpl_1127.cpp",
+"status": "honest"
+},
+"00558B84": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00558B84.cpp",
 "status": "honest"
 },
 "00558BF0": {
@@ -95109,6 +97113,13 @@
 "path": "src/work5/templater/gen/func_0055FD10.cpp",
 "status": "honest"
 },
+"0055FD24": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0055FD24.c",
+"status": "honest"
+},
 "0055FDE0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -95921,6 +97932,13 @@
 "path": "src/work8/lead/matched_1020/00569884_replace_pragma1126.c",
 "status": "honest"
 },
+"005699DC": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/005699DC.c",
+"status": "honest"
+},
 "00569A3C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -95968,6 +97986,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections -I src/work8/fam_rtti",
 "hack_reasons": [],
 "path": "src/work8/audit_reloc/fix/src/00569C10.cpp",
+"status": "honest"
+},
+"00569C64": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00569C64.c",
 "status": "honest"
 },
 "00569CB0": {
@@ -96971,6 +98996,13 @@
 "path": "src/work7/gpt21/func_0056C860.cpp",
 "status": "honest"
 },
+"0056C890": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0056C890.c",
+"status": "honest"
+},
 "0056C934": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -97548,6 +99580,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/templater/gen/func_0056F890.cpp",
+"status": "honest"
+},
+"0056F89C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O2 --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0056F89C.c",
 "status": "honest"
 },
 "0056F8DC": {
@@ -99029,6 +101068,13 @@
 "path": "src/work7/gpt21/func_0057D244.cpp",
 "status": "honest"
 },
+"0057D5C4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0057D5C4.cpp",
+"status": "honest"
+},
 "0057D630": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -99363,6 +101409,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/fam_rtti2/func_0057F260.cpp",
+"status": "honest"
+},
+"0057F3D0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0057F3D0.cpp",
 "status": "honest"
 },
 "0057F508": {
@@ -100120,6 +102173,13 @@
 "path": "src/work8/F2/f_00545AB0.cpp",
 "status": "honest"
 },
+"00583E90": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00583E90.c",
+"status": "honest"
+},
 "00583EE0": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -100167,6 +102227,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/chain4base.cpp",
+"status": "honest"
+},
+"005843F0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/005843F0.c",
 "status": "honest"
 },
 "00584428": {
@@ -100899,6 +102966,20 @@
 "path": "src/work7/gpt21/func_00588F20.cpp",
 "status": "honest"
 },
+"00588F28": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00588F28.c",
+"status": "honest"
+},
+"00588FD4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00588FD4.c",
+"status": "honest"
+},
 "00589030": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -101088,6 +103169,13 @@
 "path": "src/work7/gpt21/func_0058A7E8.cpp",
 "status": "honest"
 },
+"0058A7F4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0058A7F4.cpp",
+"status": "honest"
+},
 "0058A870": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -101200,6 +103288,13 @@
 "path": "src/work7/gpt29/func_0058AC9C.cpp",
 "status": "honest"
 },
+"0058ADE0": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0058ADE0.cpp",
+"status": "honest"
+},
 "0058AECC": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections --gnu --inlinemax=20",
@@ -101310,6 +103405,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/ds7/chain4base.cpp",
+"status": "honest"
+},
+"0058BDA4": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/fpic -O2 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0058BDA4.cpp",
 "status": "honest"
 },
 "0058BE04": {
@@ -101991,6 +104093,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt21/func_0058E988.cpp",
+"status": "honest"
+},
+"0058E99C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0058E99C.cpp",
 "status": "honest"
 },
 "0058E9F0": {
@@ -102721,6 +104830,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/templater/gen/func_0058F168.cpp",
+"status": "honest"
+},
+"0058F214": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0058F214.cpp",
 "status": "honest"
 },
 "0058F264": {
@@ -106854,6 +108970,13 @@
 "path": "src/work8/fam_sti/func_005CB3A0.cpp",
 "status": "honest"
 },
+"005CB48C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/005CB48C.c",
+"status": "honest"
+},
 "005CB590": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -110823,6 +112946,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/lead/matched_1020/00602214_replace_prov1.cpp",
+"status": "honest"
+},
+"00602598": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00602598.c",
 "status": "honest"
 },
 "00602770": {
@@ -123478,6 +125608,13 @@
 "path": "src/work8/perm_local/imported/func_006549D4.cpp",
 "status": "hack"
 },
+"00654B58": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00654B58.cpp",
+"status": "honest"
+},
 "00654C3C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -123518,6 +125655,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/templater/gen/func_00654F80.cpp",
+"status": "honest"
+},
+"00654F90": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00654F90.cpp",
 "status": "honest"
 },
 "0065516C": {
@@ -123665,6 +125809,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work5/templater/gen/func_00655F34.cpp",
+"status": "honest"
+},
+"00655F44": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime -Ono_tailcall --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00655F44.cpp",
 "status": "honest"
 },
 "00656120": {
@@ -126009,6 +128160,13 @@
 "path": "src/work7/gpt22/func_006723CC.cpp",
 "status": "honest"
 },
+"00672404": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/fpic -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00672404.cpp",
+"status": "honest"
+},
 "00672514": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
@@ -126128,6 +128286,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt22/func_00673F54.cpp",
+"status": "honest"
+},
+"00673F8C": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/fpic -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/00673F8C.cpp",
 "status": "honest"
 },
 "0067409C": {
@@ -129248,11 +131413,25 @@
 "path": "src/work7/gpt22/func_0068A050.cpp",
 "status": "honest"
 },
+"0068A080": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0068A080.cpp",
+"status": "honest"
+},
 "0068A19C": {
 "cc": "4.1/b1049",
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work8/opus_tp3b/func_0068A19C.cpp",
+"status": "honest"
+},
+"0068A244": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0068A244.cpp",
 "status": "honest"
 },
 "0068A368": {
@@ -130492,6 +132671,13 @@
 "flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
 "hack_reasons": [],
 "path": "src/work7/gpt30/variants/68FB40/v54.cpp",
+"status": "honest"
+},
+"0068FD18": {
+"cc": "4.1/b1049",
+"flags": "--cpu=MPCore --fpmode=fast --apcs=/interwork -O3 -Otime --split_sections",
+"hack_reasons": [],
+"path": "src/work8/lead/matched_1020/0068FD18.c",
 "status": "honest"
 },
 "006901E4": {
