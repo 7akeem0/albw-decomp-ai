@@ -222,16 +222,28 @@ def dis1(a):
     return l[0] if l else None
 
 
+def pc_literal(w, a):
+    """Literal address read by a PC-relative LDR / VLDR word w at a, from the bits (else None)."""
+    if (w & 0x0F7F0000) == 0x051F0000 or (w & 0x0F3F0E00) == 0x0D1F0A00:
+        off = (w & 0xFFF) if (w & 0x0F000000) == 0x05000000 else (w & 0xFF) * 4
+        return a + 8 + (off if w & 0x00800000 else -off)
+    return None
+
+
 def code_end(start, end):
     """Split [start,end) into instructions and trailing literal pool (words loaded PC-relative)."""
     pool = set()
     for a in range(start, end, 4):
+        lits = []
+        t = pc_literal(rd32(a), a)  # from the bits: any displacement, including zero
+        if t is not None:
+            lits.append(t)
         ins = dis1(a)
-        if ins is None:
-            continue
-        m = re.search(r"\[pc, #(-?0x[0-9a-f]+|-?\d+)\]", ins.op_str)
-        if m and ins.mnemonic.startswith(("ldr", "vldr")):
-            tgt = ins.address + 8 + int(m.group(1), 0)
+        if ins is not None:
+            m = re.search(r"\[pc, #(-?0x[0-9a-f]+|-?\d+)\]", ins.op_str)
+            if m and ins.mnemonic.startswith(("ldr", "vldr")):
+                lits.append(ins.address + 8 + int(m.group(1), 0))
+        for tgt in lits:
             if start <= tgt < end:
                 pool.add(tgt & ~3)
     ce = end
@@ -279,9 +291,11 @@ def listing(start, end, data_words=None):
                 note = name_of(t) or ""
             else:
                 note = f"<+{t - start:#x}>"
+        la = pc_literal(rd32(a), a)  # capstone prints a zero displacement as "[pc]" (no "#0")
         m = re.search(r"\[pc, #(-?0x[0-9a-f]+|-?\d+)\]", ins.op_str)
-        if m:
+        if la is None and m:
             la = ins.address + 8 + int(m.group(1), 0)
+        if la is not None:
             if in_text(la):
                 v = rd32(la & ~3)
                 note = f"={v:#x} {name_of(v) or ''}".rstrip()
