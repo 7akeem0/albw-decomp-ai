@@ -1,0 +1,52 @@
+typedef unsigned int u32;
+
+extern char ro_006CD530[];
+extern char ro_006D2174[];
+extern char ro_006E0B24[];
+extern char ro_006EB7B0[];
+extern unsigned func_002E1B70(unsigned);
+extern unsigned func_0036746C(unsigned);
+extern unsigned func_0036D0E0();
+extern unsigned func_0035D6D0(unsigned, unsigned, unsigned);
+extern unsigned func_00503368(unsigned);
+extern unsigned func_004EE540(unsigned, unsigned, unsigned);
+extern unsigned func_001510A4(unsigned);
+void func_001873A8(unsigned a0)
+{
+  unsigned t1, t2, t3, t4, t5, t6, t7, t8;
+  unsigned t9, t10, t11, t12, t13, t14, t15, t17;
+  unsigned t18, t19, t20, t22;
+  t1 = (unsigned)ro_006CD530 + 0xB8;
+  *(unsigned *)((char *)a0 + 0x320) = t1;
+  t2 = a0 + 0x800;
+  t3 = t2 + 0x1C8;
+  *(unsigned *)((char *)a0) = (unsigned)ro_006CD530;
+  func_002E1B70(t3);
+  t4 = a0 + 0x800;
+  t5 = t4 + 0x18C;
+  t6 = func_0036746C(t5);
+  t7 = t6 + (-2048);
+  t8 = t7 + (-396);
+  t9 = (unsigned)ro_006EB7B0 + 0xB8;
+  *(unsigned *)((char *)t6 - 1644) = t9;
+  *(unsigned *)((char *)t6 - 2444) = (unsigned)ro_006EB7B0;
+  t10 = t6 + (-292);
+  func_0036D0E0(t10, t9, (unsigned)ro_006EB7B0);
+  t11 = t8 + 0x800;
+  t12 = t11 + 0x64;
+  func_0036D0E0(t12);
+  t13 = t8 + 0x400;
+  t14 = t13 + 0x35C;
+  t15 = (unsigned)ro_006D2174 + 0x98;
+  *(unsigned *)((char *)t8 + 0x320) = t15;
+  *(unsigned *)((char *)t8) = (unsigned)ro_006D2174;
+  t17 = (func_0035D6D0(t14, t15, (unsigned)ro_006D2174)) + (-740);
+  t18 = func_00503368(t17);
+  t19 = (unsigned)ro_006E0B24 + 0x5C;
+  *(unsigned *)((char *)t18 - 344) = t19;
+  *(unsigned *)((char *)t18 - 1144) = (unsigned)ro_006E0B24;
+  t20 = t18 + (-104);
+  t22 = (func_004EE540(t20, t19, (unsigned)ro_006E0B24)) + (-1040);
+  func_001510A4(t22);
+  return;
+}
